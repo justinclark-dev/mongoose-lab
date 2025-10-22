@@ -1,0 +1,5 @@
+# protect our secrets
+.env
+
+# don't overcrowd our github
+node_modules
